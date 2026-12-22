@@ -1,0 +1,33 @@
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
+
+#Windows XP operating system
+
+1-Launch the 'start-virtual-desktop' file.battery`
+
+2 - Once launch 'Tap http://localhost:3000 `
+
+3-Once this is done, then you have a lot of fun!
+
+#Software for Windows XP
+
+- Browser with proxy
+
+- File explorer
+
+- Python 3.15.2 is installed
+
+- Windows Defender
+
+-Isolated environment
+
+-Firewalls
+
+-Personalized Youtube
+
+-Custom Github
+
+Update :
+
+For the next version we are thinking of putting some .exe executable (Beta)
