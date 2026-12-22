@@ -1,5 +1,5 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="(https://github.com/wissam654321/Project-Fortnite-Launcheur/raw/main/xp.png)" />
+<img width="1200" height="475" alt="GHBanner" src="https://github.com/wissam654321/Project-Fortnite-Launcheur/raw/main/xp.png" />
 </div>
 
 #Windows XP operating system
