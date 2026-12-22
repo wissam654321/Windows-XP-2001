@@ -2,6 +2,7 @@
 <img width="240" height="240" alt="GHBanner" src="https://github.com/wissam654321/Project-Fortnite-Launcheur/raw/main/xp.png" />
 </div>
 
+<div align="center">
 #Windows XP operating system
 
 1-Launch the 'start-virtual-desktop' file.battery`
@@ -31,3 +32,4 @@
 Update :
 
 For the next version we are thinking of putting some .exe executable (Beta)
+</div>
