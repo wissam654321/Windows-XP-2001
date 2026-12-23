@@ -5,11 +5,13 @@
 
 #Windows XP operating system
 
-1-Launch the 'start-virtual-desktop' file.battery`
+1-Install Node.js https://nodejs.org/
 
-2 - Once launch 'Tap http://localhost:3000 `
+2-Launch the 'start-virtual-desktop' file.battery`
 
-3-Once this is done, then you have a lot of fun!
+3 - Once launch 'Tap http://localhost:3000 `
+
+4-Once this is done, then you have a lot of fun!
 
 #Software for Windows XP
 
