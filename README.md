@@ -19,7 +19,7 @@
 
 - File explorer
 
-- Python 3.15.2 is installed
+- Python 3.12 is installed
 
 - Windows Defender
 
