@@ -21,25 +21,25 @@
 
 - Windows Defender
 
--Isolated environment
+- Isolated environment
 
--Firewalls
+- Firewalls
 
--Personalized Youtube
+- Personalized Youtube
 
--Custom Github
+- Custom Github
 
--Microsoft Online Store
+- Microsoft Online Store
 
--VS Studio XP
+- VS Studio XP
 
--Browser
+- Browser
 
--Command Prompt
+- Command Prompt
 
--Task Manager
+- Task Manager
 
--Media Player
+- Media Player
 And much more!
 
 Windows XP Browser Version 1.0.1
