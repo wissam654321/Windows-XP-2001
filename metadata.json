@@ -1,6 +1,0 @@
-{
-  "name": "Bureau Virtuel XP",
-  "description": "Un ordinateur virtuel Windows XP et rétro années 90-2000 complet dans le navigateur, avec bureau interactif, menu Démarrer, explorateur de fichiers, terminal DOS, navigateur web isolé, lecteur multimédia, installateur virtuel et mini-jeux classiques.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
