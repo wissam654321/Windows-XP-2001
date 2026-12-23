@@ -29,7 +29,18 @@
 
 -Custom Github
 
-Update :
+-Microsoft Online Store
 
-For the next version we are thinking of putting some .exe executable (Beta)
+-VS Studio XP
+
+-Browser
+
+-Command Prompt
+
+-Task Manager
+
+-Media Player
+And much more!
+
+Windows XP Browser Version 1.0.1
 
